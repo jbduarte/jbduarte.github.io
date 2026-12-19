@@ -11,7 +11,17 @@ redirect_from:
 > **Fields of Interest**: Macroeconomics, Housing, Monetary Policy and Economic Growth
 
 
-My research focuses on two main areas: housing and structural transformation. In housing, I incorporate micro-founded features of the housing market into macroeconomic models to study the interplay between monetary policy and the housing market. In structural transformation, I study how the sectoral composition of the economy explains the slowdown in aggregate labor productivity growth. Methodologically, I use a mix of theory and empirical methods to study the aforementioned research questions.
+I am a macroeconomist working on monetary policy, housing, and structural transformation.
+
+**Monetary policy.** I study how, and how fast, monetary policy reaches households and firms. Using daily transaction data, my coauthors and I show that monetary policy has effects in the short run, and not only after long lags. I also study why the same policy has different effects across euro area countries, and the role of financial integration in its transmission.
+
+**Housing.** I incorporate micro-founded features of the housing market into macroeconomic models to study the interplay between monetary policy and housing: homeownership, rents, and what they imply for inflation.
+
+**Structural transformation.** I study how the sectoral composition of the economy explains differences in aggregate labor productivity growth, in particular why Europe has fallen behind the United States.
+
+**Taxation.** More recent work looks at how firms and banks respond to corporate tax increases, and at what technological change and rising earnings inequality imply for optimal taxation.
+
+Methodologically, I combine theory with empirical methods, often using micro data.
 
 ---
 

@@ -17,9 +17,7 @@ I am a macroeconomist working on monetary policy, housing, and structural transf
 
 **Housing.** I incorporate micro-founded features of the housing market into macroeconomic models to study the interplay between monetary policy and housing: homeownership, rents, and what they imply for inflation.
 
-**Structural transformation.** I study how the sectoral composition of the economy explains differences in aggregate labor productivity growth, in particular why Europe has fallen behind the United States.
-
-**Taxation.** More recent work looks at how firms and banks respond to corporate tax increases, and at what technological change and rising earnings inequality imply for optimal taxation.
+**Structural transformation.** I study how the sectoral composition of the economy explains differences in aggregate labor productivity growth, in particular why Europe has fallen behind the United States. I also study what technological change and rising earnings inequality imply for optimal taxation, and how firms and banks respond to corporate tax increases.
 
 Methodologically, I combine theory with empirical methods, often using micro data.
 

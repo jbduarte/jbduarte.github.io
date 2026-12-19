@@ -6,6 +6,9 @@ main:
   - title: "Teaching"
     url: /teaching/    
     
+  - title: "Ph.D. Advisees"
+    url: /supervision
+
   - title: "Code"
     url: /code/
     
@@ -14,6 +17,3 @@ main:
 
   - title: "Blog"
     url: /blog
-
-  - title: "Ph.D. Advisees"
-    url: /supervision
